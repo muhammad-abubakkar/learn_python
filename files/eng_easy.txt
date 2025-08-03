@@ -1,0 +1,13 @@
+Artificial Intelligence, or AI, is a branch of computer science that makes machines think and act like humans.
+It allows computers and robots to do tasks that usually need human intelligence.
+These tasks include understanding language, recognizing images, solving problems, and making decisions.
+AI is used in many parts of our daily lives.
+For example, when we use voice assistants like Siri or Alexa, AI helps them understand and answer our questions.
+AI is also used in online shopping, video games, self-driving cars, and even in hospitals to help doctors.
+There are many benefits of AI. 
+It can work faster than humans and does not get tired.
+It can help make life easier and more comfortable.
+However, some people worry that AI might take away jobs or become too powerful.
+That’s why it is important to use AI wisely and safely.
+In conclusion, AI is a powerful tool that is changing the world.
+If we use it correctly, it can help us solve big problems and make life better for everyone.
